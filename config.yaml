@@ -1,0 +1,8 @@
+# config.yaml
+
+scheduler:
+  interval_minutes: 30   # how often to check flight prices
+
+email:
+  from: wajihurrehman2001@gmail.com   # sender email (must match SMTP_USER in .env)
+ 
